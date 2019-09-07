@@ -1,1 +1,1 @@
-# Copyright (C) 2019  Irsyad Jamal Pratama Putra
+### Copyright &copy; 2019  Irsyad Jamal Pratama Putra
